@@ -1,6 +1,7 @@
 // This is a generated file; do not edit or check into version control.
-FLUTTER_ROOT=C:\flutter\flutter3.7\flutter
-FLUTTER_APPLICATION_PATH=C:\project\flutter\flutter_xlider
+FLUTTER_ROOT=/Users/ali/fvm/versions/stable
+FLUTTER_APPLICATION_PATH=/Users/ali/Projects/AlmasStudio/MemeBox/packages/flutter_xlider
+FLUTTER_FRAMEWORK_SWIFT_PACKAGE_PATH=/Users/ali/Projects/AlmasStudio/MemeBox/packages/flutter_xlider/macos/Flutter/ephemeral/Packages/.packages/FlutterFramework
 COCOAPODS_PARALLEL_CODE_SIGN=true
 FLUTTER_BUILD_DIR=build
 FLUTTER_BUILD_NAME=3.4.0
