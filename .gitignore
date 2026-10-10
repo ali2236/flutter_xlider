@@ -44,3 +44,9 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+/ios/Flutter/ephemeral/.swift_pm.lock
+/macos/Flutter/ephemeral/.swift_pm.lock
+/ios/Flutter/ephemeral/flutter_lldb_helper.py
+/ios/Flutter/ephemeral/flutter_lldbinit
+/ios/Flutter/ephemeral/flutter_native_integration.env
+/macos/Flutter/ephemeral/flutter_native_integration.env
